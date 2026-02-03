@@ -4,7 +4,7 @@ Application de chat intelligent pour explorer les données électorales de Côte
 
 ## 📋 Vue d'ensemble
 
-Cette application implémente les **Niveaux 1 et 2** du challenge :
+Cette application implémente les **Niveaux 1 et 2** du challenge  et elle est disponible sur le repo https://github.com/fanigus/electoral-chatbot :
 
 ### ✅ Niveau 1 - Agent Texte-SQL
 - ✅ Ingestion et structuration des données PDF
